@@ -1,5 +1,5 @@
 # githubrepo
-my first reository
+my first repository
 <br>
 author : prachiti 
 
